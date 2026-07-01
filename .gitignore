@@ -1,0 +1,11 @@
+# Environment variables (contain API keys and secrets)
+.env
+.env.local
+.env.*.local
+
+# Claude Code local settings (personal permissions/config)
+.claude/settings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
